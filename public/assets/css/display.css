@@ -44,9 +44,25 @@
 /* Fit the complete display dashboard inside a landscape monitor viewport. */
 @media(min-width:1051px){
     html,body{height:100%;overflow:hidden}
-    .display-shell{height:100vh;height:100svh;min-height:0}
-    .dashboard-grid{min-height:0}
+    .display-shell{height:100vh;height:100svh;min-height:0;padding-top:0}
+    .topbar{flex:none;min-height:clamp(64px,9vh,96px)}
+    .dashboard-grid{min-height:0;grid-template-columns:minmax(0,.8fr) minmax(0,1.1fr) minmax(0,1.1fr);container-type:size}
+    .queue-column{display:flex;flex-direction:column;gap:14px}
+    .queue-hospital-name{flex:none;margin:0 0 2px;color:var(--teal-dark);font:800 clamp(17px,1.5vw,25px)/1.15 Manrope,sans-serif;letter-spacing:.04em;text-align:center}
+    .queue-card{min-height:0}
+    .promo-panel{justify-self:center;align-self:center;width:auto;height:100%;max-width:100%;aspect-ratio:9 / 16}
+    .promo-slide{background-size:cover}
+    .media-panel{position:relative;padding:0;background:#10201e}
+    .media-heading{position:absolute;z-index:2;top:14px;left:14px;right:14px;min-height:0;padding:0;background:#ffffffdf;border-radius:9px;padding:6px 9px}
+    .video-screen{flex:none;align-self:center;width:auto;max-width:100%;height:100%;aspect-ratio:9 / 16;margin-block:auto;border-radius:0}
 }
+@supports(width:1cqh){
+    @media(min-width:1051px){
+        .promo-panel{width:min(100%,56.25cqh);height:auto;max-height:100%}
+        .video-screen{width:min(100%,56.25cqh);height:auto;max-height:100%}
+    }
+}
+@media(max-width:650px){.queue-hospital-name{grid-column:1 / -1;margin:0 0 2px;text-align:left;font-size:14px}}
 :root{--teal:#A0D6B4;--teal-light:#eaf5ed}
 .brand-logo{box-shadow:0 5px 12px #a0d6b433}
 .brand-logo svg{fill:var(--teal-dark)}

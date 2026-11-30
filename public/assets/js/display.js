@@ -84,22 +84,6 @@ if (ticker && RUNNING_TEXT_ITEMS.length) {
     renderTickerGroup(ticker, true);
 }
 
-const clockElement = document.getElementById('digital-clock');
-const dateElement = document.getElementById('date-line');
-const jakartaTime = (options) => new Intl.DateTimeFormat('id-ID', {
-    timeZone: 'Asia/Jakarta',
-    ...options,
-});
-
-function updateClock() {
-    const now = new Date();
-    clockElement.textContent = jakartaTime({ hour: '2-digit', minute: '2-digit', second: '2-digit', hour12: false }).format(now);
-    dateElement.textContent = jakartaTime({ weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' }).format(now);
-}
-
-updateClock();
-window.setInterval(updateClock, 1000);
-
 const slideContainer = document.getElementById('promo-slides');
 const indicatorContainer = document.getElementById('slide-indicators');
 let currentSlide = 0;
