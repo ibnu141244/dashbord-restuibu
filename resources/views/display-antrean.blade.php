@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="theme-color" content="#f4f8f7">
     <title>Display Informasi — RS Restu Ibu</title>
-    <link rel="stylesheet" href="{{ asset('assets/css/display.css') }}?v=9">
+    <link rel="stylesheet" href="{{ asset('assets/css/display.css') }}?v=10">
 </head>
 <body>
 <div class="display-shell">

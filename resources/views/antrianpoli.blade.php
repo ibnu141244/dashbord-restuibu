@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="theme-color" content="#A0D6B4">
     <title>Antrian Poli — RS Restu Ibu</title>
-    <link rel="stylesheet" href="{{ asset('assets/css/antrianpoli.css') }}?v=4">
+    <link rel="stylesheet" href="{{ asset('assets/css/antrianpoli.css') }}?v=5">
 </head>
 <body>
 @php

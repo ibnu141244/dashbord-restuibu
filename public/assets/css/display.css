@@ -40,6 +40,13 @@
 .video-screen video{display:block;width:100%;height:100%;object-fit:contain;background:#10201e}
 .promo-slide{background-size:contain;background-repeat:no-repeat;background-color:var(--teal-light)}
 @media(max-width:650px){.media-panel{height:300px;min-height:300px}.video-screen{flex:1}}
+
+/* Fit the complete display dashboard inside a landscape monitor viewport. */
+@media(min-width:1051px){
+    html,body{height:100%;overflow:hidden}
+    .display-shell{height:100vh;height:100svh;min-height:0}
+    .dashboard-grid{min-height:0}
+}
 :root{--teal:#A0D6B4;--teal-light:#eaf5ed}
 .brand-logo{box-shadow:0 5px 12px #a0d6b433}
 .brand-logo svg{fill:var(--teal-dark)}

@@ -4,6 +4,19 @@
 @media(max-width:900px){.queue-dashboard{padding:18px 22px}.service-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.service-card{min-height:410px}.queue-header{gap:14px}.header-right{gap:14px}}
 @media(max-width:600px){.queue-dashboard{padding:12px;min-height:100vh}.queue-header{align-items:flex-start;padding:12px;gap:10px}.hospital-identity{gap:9px}.hospital-logo{width:41px;height:41px;border-radius:12px}.hospital-logo svg{width:23px}.hospital-name strong{font-size:13px}.hospital-name span{font-size:9px}.header-right{gap:8px;flex-direction:column;align-items:flex-end}.datetime time{font-size:14px}.datetime span{font-size:8px}.take-ticket{height:35px;padding:0 9px;border-radius:8px;font-size:9px}.take-ticket svg{width:14px}.welcome-row{display:block;margin:28px 2px 17px}.welcome-row h1{font-size:27px}.welcome-row p{font-size:11px}.connection-state{display:inline-flex;margin-top:13px;font-size:9px}.service-grid{grid-template-columns:1fr;gap:12px}.service-card{min-height:370px;padding:18px}.service-card h2{font-size:19px}.queue-number-panel{min-height:150px;margin-top:18px}.queue-number-panel strong{font-size:52px}.service-metrics{padding-top:13px}.metric-copy small{font-size:7px}.queue-footer{flex-wrap:wrap;padding-top:18px}.footer-note{order:3;width:100%;margin:0 0 0 37px}.queue-footer>a{margin-left:auto;font-size:9px}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{transition:none!important}}
+
+/* Keep all service cards and the footer visible on a landscape display. */
+@media(min-width:901px){
+    html,body{height:100%;overflow:hidden}
+    .queue-dashboard{height:100vh;height:100svh;min-height:0;padding:clamp(14px,2.2vh,30px) clamp(20px,3vw,48px);}
+    .queue-header{flex:none}
+    .welcome-row{flex:none;margin:clamp(16px,3vh,36px) 2px clamp(12px,2vh,24px)}
+    .service-grid{flex:1;min-height:0;}
+    .service-card{min-height:0;padding:clamp(14px,2vh,26px);}
+    .queue-number-panel{flex:1;min-height:110px;margin-top:clamp(12px,2vh,22px);}
+    .service-metrics{grid-template-columns:1fr;}
+    .queue-footer{flex:none;margin-top:0;padding-top:clamp(10px,1.8vh,18px);}
+}
 .service-metrics{grid-template-columns:1fr}
 .service-k .service-icon,.service-k .queue-number-panel{background:#fff5d8}
 .service-k .service-icon,.service-k h2,.service-k .queue-number-panel strong,.service-k .queue-label{color:#8a6500}
