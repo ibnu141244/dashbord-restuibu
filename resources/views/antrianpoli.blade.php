@@ -23,9 +23,6 @@
         </a>
         <div class="header-right">
             <div class="datetime" aria-label="Tanggal dan waktu WIB"><time id="poli-clock">--:--:--</time><span id="poli-date">Memuat tanggal…</span></div>
-            <button class="take-ticket" type="button" disabled aria-disabled="true" title="Fitur pengambilan antrean belum terhubung dengan sistem">
-                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg><span>Ambil Antrean</span>
-            </button>
         </div>
     </header>
 
